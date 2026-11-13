@@ -1,1 +1,65 @@
-\input{latex/color.tex}
+\documentclass[12pt]{scrartcl}
+
+% Pakete und globale Einstellungen
+\input{preamble.tex}
+
+
+\begin{document}
+
+% ==============================================
+% TITELSEITE
+% ==============================================
+\subfile{sections/titlepage/titlepage.tex}
+
+% ==============================================
+% VERZEICHNISSE
+% ==============================================
+
+% Inhaltsverzeichnis
+\tableofcontents
+\clearpage
+
+% Abbildungsverzeichnis
+\listoffigures
+
+% Tabellenverzeichnis
+\listoftables
+\clearpage
+
+% Abkürzungsverzeichnis
+\subfile{sections/abbreviations/abbreviations.tex}
+\clearpage
+
+
+% ==============================================
+% ZUSAMMENFASSUNG / Abstract
+% ==============================================
+\subfile{sections/abstract/abstract.tex}
+\clearpage
+
+% ==============================================
+% HAUPTTEIL
+% ==============================================
+
+% Einleitung
+\subfile{sections/01-introduction/introduction.tex}
+\clearpage
+
+% Grundlagen
+\subfile{sections/02-essentials/essentials.tex}
+\clearpage
+
+% Diskussion
+\subfile{sections/03-discussion/discussion.tex}
+\clearpage
+
+% Schluss
+\subfile{sections/04-finish/finish.tex}
+\clearpage
+
+% ==============================================
+% LITERATURVERZEICHNIS
+% ==============================================
+\printbibliography
+
+\end{document}

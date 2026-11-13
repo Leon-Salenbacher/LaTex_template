@@ -1,313 +1,192 @@
-## Core latex/pdflatex auxiliary files:
+
+##################################################
+# LATEX - GITIGNORE
+##################################################
+
+
+##################################################
+# 1. LATEX - HILFSDATEIEN
+##################################################
+
+# Temporäre Dateien des LaTeX-Compilers
 *.aux
-*.lof
 *.log
-*.lot
-*.fls
 *.out
 *.toc
-*.fmt
-*.fot
-*.cb
-*.cb2
-.*.lb
 
-## Intermediate documents:
-*.dvi
-*.xdv
-*-converted-to.*
-# these rules might exclude image files for figures etc.
-# *.ps
-# *.eps
-# *.pdf
+# Verzeichnisse für Abbildungen und Tabellen
+*.lof
+*.lot
 
-## Generated if empty string is given at "Please type another file name for output:"
-.pdf
-
-## Bibliography auxiliary files (bibtex/biblatex/biber):
-*.bbl
-*.bbl-SAVE-ERROR
-*.bcf
-*.bcf-SAVE-ERROR
-*.blg
-*-blx.aux
-*-blx.bib
-*.run.xml
-
-## Build tool auxiliary files:
+# Weitere LaTeX-Hilfsdateien
+*.fls
 *.fdb_latexmk
-*.synctex
-*.synctex(busy)
 *.synctex.gz
-*.synctex.gz(busy)
-*.pdfsync
-*.rubbercache
-rubber.cache
+*.synctex.gz\(busy\)
+*.xdv
+*.dvi
 
-## Build tool directories for auxiliary files
-# latexrun
-latex.out/
-
-## Auxiliary and intermediate files from other packages:
-# algorithms
-*.alg
-*.loa
-
-# achemso
-acs-*.bib
-
-# amsthm
-*.thm
-
-# attachfile2
-*.atfi
-
-# beamer
-*.nav
-*.pre
-*.snm
-*.vrb
-
-# changes
-*.soc
-*.loc
-
-# comment
-*.cut
-
-# cprotect
-*.cpt
-
-# elsarticle (documentclass of Elsevier journals)
-*.spl
-
-# endnotes
-*.ent
-
-# fixme
-*.lox
-
-# feynmf/feynmp
-*.mf
-*.mp
-*.t[1-9]
-*.t[1-9][0-9]
-*.tfm
-
-#(r)(e)ledmac/(r)(e)ledpar
-*.end
-*.?end
-*.[1-9]
-*.[1-9][0-9]
-*.[1-9][0-9][0-9]
-*.[1-9]R
-*.[1-9][0-9]R
-*.[1-9][0-9][0-9]R
-*.eledsec[1-9]
-*.eledsec[1-9]R
-*.eledsec[1-9][0-9]
-*.eledsec[1-9][0-9]R
-*.eledsec[1-9][0-9][0-9]
-*.eledsec[1-9][0-9][0-9]R
-
-# glossaries
-*.acn
-*.acr
-*.glg
-*.glo
-*.gls
-*.glsdefs
-*.lzo
-*.lzs
-*.slg
-*.slo
-*.sls
-
-# uncomment this for glossaries-extra (will ignore makeindex's style files!)
-# *.ist
-
-# gnuplot
-*.gnuplot
-*.table
-
-# gnuplottex
-*-gnuplottex-*
-
-# gregoriotex
-*.gaux
-*.glog
-*.gtex
-
-# htlatex
-*.4ct
-*.4tc
-*.idv
-*.lg
-*.trc
+# Dateien für Querverweise und Referenzen
 *.xref
-
-# hypdoc
-*.hd
-
-# hyperref
 *.brf
 
-# knitr
-*-concordance.tex
-# TODO Uncomment the next line if you use knitr and want to ignore its generated tikz files
-# *.tikz
-*-tikzDictionary
 
-# listings
-*.lol
+##################################################
+# 2. LITERATURVERZEICHNIS - BIBER / BIBLATEX
+##################################################
 
-# luatexja-ruby
-*.ltjruby
+# Temporäre Dateien für Biber
+*.bcf
+*.bbl
+*.blg
 
-# makeidx
+# Biber-Cache und Hilfsdateien
+*.run.xml
+
+# Temporäre Bibliografiedateien
+*.bbl-SAVE-ERROR
+
+
+##################################################
+# 3. ABKÜRZUNGEN / GLOSSARE / INDEX
+##################################################
+
+# Glossare
+*.glo
+*.gls
+*.glg
+*.glsdefs
+*.ist
+
+# Abkürzungsverzeichnis
+*.acn
+*.acr
+*.alg
+
+# Weitere Glossar-Hilfsdateien
+*.slo
+*.sls
+*.slg
+
+# Index
 *.idx
-*.ilg
 *.ind
+*.ilg
 
-# minitoc
-*.maf
-*.mlf
-*.mlt
-*.mtc[0-9]*
-*.slf[0-9]*
-*.slt[0-9]*
-*.stc[0-9]*
 
-# minted
-_minted*
-*.data.minted
+##################################################
+# 4. MINTED - SYNTAX HIGHLIGHTING
+##################################################
+
+# Generierte Cache-Verzeichnisse von minted
+_minted-*/
+_minted/
+minted-cache/
+
+# Temporäre Dateien neuerer minted-Versionen
 *.pyg
-
-# morewrites
-*.mw
-
-# newpax
-*.newpax
-
-# nomencl
-*.nlg
-*.nlo
-*.nls
-
-# pax
-*.pax
-
-# pdfpcnotes
-*.pdfpc
-
-# sagetex
-*.sagetex.sage
-*.sagetex.py
-*.sagetex.scmd
-
-# scrwfile
-*.wrt
-
-# svg
-svg-inkscape/
-
-# sympy
-*.sout
-*.sympy
-sympy-plots-for-*.tex/
-
-# pdfcomment
-*.upa
-*.upb
-
-# pythontex
-*.pytxcode
-pythontex-files-*/
-
-# tcolorbox
+*.pygtex
 *.listing
 
-# thmtools
-*.loe
 
-# TikZ & PGF
-*.dpth
-*.md5
-*.auxlock
+##################################################
+# 5. LATEXMK / BUILD
+##################################################
 
-# titletoc
-*.ptc
+# Build-Verzeichnisse
+/build/
+/out/
+/output/
+/tmp/
+/temp/
 
-# todonotes
-*.tdo
+# Zusätzliche latexmk-Dateien
+*.fdb_latexmk
+*.latexmk
 
-# vhistory
-*.hst
-*.ver
 
-# easy-todo
-*.lod
+##################################################
+# 6. PDF-AUSGABE
+##################################################
 
-# xcolor
-*.xcp
+# Generierte PDF-Dateien standardmäßig ignorieren
+*.pdf
 
-# xmpincl
-*.xmpi
+# Optional: Bestimmte PDFs trotzdem versionieren
+# !VerteilteSysteme.pdf
 
-# xindy
-*.xdy
+# Optional: PDF-Dateien im Ressourcenordner erlauben
+# !resources/**/*.pdf
 
-# xypic precompiled matrices and outlines
-*.xyc
-*.xyd
 
-# endfloat
-*.ttt
-*.fff
+##################################################
+# 7. EDITOREN / IDEs
+##################################################
 
-# Latexian
-TSWLatexianTemp*
+# VS Code:
+# Persönliche Einstellungen ignorieren
+.vscode/*
 
-## Editors:
-# WinEdt
+# Gemeinsame Projekteinstellungen versionieren
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# JetBrains / IntelliJ
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.#*
+
+# Temporäre Editor-Dateien
 *.bak
-*.sav
+*.tmp
+*.temp
 
-# Texpad
-.texpadtmp
 
-# LyX
-*.lyx~
+##################################################
+# 8. BETRIEBSSYSTEM
+##################################################
 
-# Kile
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+.Trash-*/
+
+
+##################################################
+# 9. SONSTIGE TEMPORÄRE DATEIEN
+##################################################
+
+# Python-Cache, z. B. bei minted/Pygments
+__pycache__/
+*.pyc
+
+# Backup-Dateien
 *.backup
+*.old
+*.orig
 
-# gummi
-.*.swp
+# Lock- und temporäre Dateien
+*.lock
+*.lock~
 
-# KBibTeX
-*~[0-9]*
-
-# TeXnicCenter
-*.tps
-
-# auto folder when using emacs and auctex
-./auto/*
-*.el
-
-# expex forward references with \gathertags
-*-tags.tex
-
-# standalone packages
-*.sta
-
-# Makeindex log files
-*.lpz
-
-# xwatermark package
-*.xwm
-
-# REVTeX puts footnotes in the bibliography by default, unless the nofootinbib
-# option is specified. Footnotes are the stored in a file with suffix Notes.bib.
-# Uncomment the next line to have this generated file ignored.
-#*Notes.bib
+# Ausnahme: Abhängigkeits- oder Projekt-Lockdateien
+# bei Bedarf gezielt wieder freigeben
