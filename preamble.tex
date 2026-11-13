@@ -18,7 +18,8 @@
 
 % Latin-Modern-Schrift
 \usepackage{lmodern}
-
+% Sprachabhängige Anführungszeichen
+\usepackage{csquotes}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % SEITENLAYOUT UND ABSTÄNDE
@@ -34,12 +35,6 @@
 % Ermöglicht die Einstellung des Zeilenabstands
 \usepackage[onehalfspacing]{setspace}
 
-% Kopf- und Fußzeilen
-\usepackage{fancyhdr}
-
-% Zugriff auf die Nummer der letzten Seite
-\usepackage{lastpage}
-
 % Verbesserte Positionierung von Floats
 \usepackage{dblfloatfix}
 
@@ -48,7 +43,6 @@
 
 % Blocksatz und zusätzliche Textausrichtungen
 \usepackage{ragged2e}
-
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % TABELLEN
@@ -179,14 +173,6 @@
 % Einbinden einzelner LaTeX-Dateien als Subfiles
 \usepackage{subfiles}
 
-% Nicht nummerierte Abschnitte wie Literaturverzeichnis
-% automatisch ins Inhaltsverzeichnis aufnehmen
-\usepackage[
-    nottoc,
-    notlof,
-    notlot
-]{tocbibind}
-
 % Verwaltung eines Abkürzungsverzeichnisses
 % printonlyused zeigt nur tatsächlich verwendete Abkürzungen
 \usepackage[printonlyused]{acronym}
@@ -237,14 +223,13 @@
 % KOPF- UND FUSSZEILE
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Fancyhdr als Seitenstil verwenden
-\pagestyle{fancy}
+\usepackage{scrlayer-scrpage}
 
-% Bestehende Kopf- und Fußzeilen leeren
-\fancyhf{}
+% Bestehende Kopf- und Fußzeilen entfernen
+\clearpairofpagestyles
 
-% Zentrierte Seitenzahl:
-% "Seite 1 von 10"
-\fancyfoot[C]{%
-    Seite \thepage\ von \pageref{LastPage}%
-}
+% Zentrierte Seitenzahl
+\cfoot*{\pagemark}
+
+% Seitenstil aktivieren
+\pagestyle{scrheadings}
