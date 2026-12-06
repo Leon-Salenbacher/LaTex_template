@@ -225,10 +225,36 @@
 % KOPF- UND FUSSZEILE
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\usepackage{scrlayer-scrpage}
+\usepackage{graphicx}
+\usepackage[headsepline, plainheadsepline]{scrlayer-scrpage}
 
 % Bestehende Kopf- und Fußzeilen entfernen
 \clearpairofpagestyles
+
+% Höhe und Abstand der Kopfzeile
+\setlength{\headheight}{35pt}
+\setlength{\headsep}{20pt}
+
+% Schriftart der Kopf- und Fußzeile
+\setkomafont{pageheadfoot}{\normalfont\small}
+
+% Kopfzeile links: Matrikelnummer
+\ihead*{%
+    \footnotesize Matrikelnummer\\
+    \matrikelnummer
+}
+
+% Kopfzeile Mitte: Arbeitstyp und Titel
+\chead*{%
+    \textbf{\arbeitstyp}\\
+    \footnotesize\arbeitstitel
+}
+
+
+% Kopfzeile rechts: Logo
+\ohead*{%
+    \includegraphics[height=1cm]{\headerlogo}
+}
 
 % Zentrierte Seitenzahl
 \cfoot*{\pagemark}
