@@ -230,6 +230,29 @@
 % Bestehende Kopf- und Fußzeilen entfernen
 \clearpairofpagestyles
 
+
+
+% Kopfzeile
+% rechts: Logo
+\ohead{
+    \includegraphics[height=1cm]{images/DHBW-Logo.png}
+}
+
+% Mittig: Projekt und Titel
+\chead{
+    \textbf{Studienarbeit} \\
+    \small Halluzinationen von KI
+}
+
+% Rechts: Autor und Matrikelnummer
+\ihead{
+    Leon Salenbacher\\
+    \small Matr.-Nr. 8368668
+}
+% Trennlinie unter der Kopfzeile
+\KOMAoptions{headsepline=true}
+
+% FUßzeile
 % Zentrierte Seitenzahl
 \cfoot*{\pagemark}
 
