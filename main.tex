@@ -1,7 +1,19 @@
-\documentclass[12pt, bibliography=totoc, listof=totoc]{scrartcl}
+\documentclass[a4paper, 12pt, bibliography=totoc, listof=totoc]{scrartcl}
 
-% Pakete und globale Einstellungen
-\input{preamble.tex}
+% ==================================================
+% KONFIGURATION
+% ==================================================
+\input{config/packages.tex}
+\input{config/metadata.tex}
+\input{config/color.tex}
+\input{config/layout.tex}
+\input{config/header-footer.tex}
+\input{config/commands.tex}
+\input{config/bibliography.tex}
+\input{config/listings.tex}
+\input{config/pdfmetadata.tex}
+
+
 
 
 \begin{document}
@@ -12,6 +24,7 @@
 \subfile{sections/titlepage/titlepage.tex}
 % PDF-Seitenanker vorübergehend deaktivieren
 \hypersetup{pageanchor=false}
+\clearpage
 
 
 % ==============================================
