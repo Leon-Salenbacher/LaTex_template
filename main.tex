@@ -21,7 +21,7 @@
 % ==============================================
 % TITELSEITE
 % ==============================================
-\subfile{sections/titlepage/titlepage.tex}
+\subfile{frontmatter/titlepage.tex}
 % PDF-Seitenanker vorübergehend deaktivieren
 \hypersetup{pageanchor=false}
 \clearpage
@@ -50,21 +50,21 @@
 \clearpage
 
 % Abkürzungsverzeichnis
-\subfile{sections/abbreviations/abbreviations.tex}
+\subfile{frontmatter/abbreviations.tex}
 \clearpage
 
 
 % Hinweise zur Nutzung von KI
-\subfile{sections/ki-use/ki-use.tex}
+\subfile{frontmatter/ki-use.tex}
 \clearpage
 
 
 %Ehrenwörtlicheerklärung
-\subfile{sections/erklaerung/erklaerung.tex}
+\subfile{frontmatter/erklaerung.tex}
 \clearpage
 
 % ZUSAMMENFASSUNG / Abstract
-\subfile{sections/abstract/abstract.tex}
+\subfile{frontmatter/abstract.tex}
 \clearpage
 
 % ==============================================
@@ -96,5 +96,11 @@
 % LITERATURVERZEICHNIS
 % ==============================================
 \printbibliography
+\clearpage
+
+% ==============================================
+% ANHANG
+% ==============================================
+\subfile{backmatter/appendix/appendix.tex}
 
 \end{document}
